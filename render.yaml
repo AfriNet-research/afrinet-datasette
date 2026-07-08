@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: afrinet-datasette
+    env: python
+    buildCommand: "bash build.sh"
+    startCommand: "datasette serve afrinet.db --metadata metadata.json --host 0.0.0.0 --port $PORT --cors"
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0

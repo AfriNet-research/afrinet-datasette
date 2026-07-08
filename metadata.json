@@ -1,0 +1,40 @@
+{
+  "title": "AfriNet Data API",
+  "description": "Daily surface weather observations from the AfriNet community operator network across Africa.",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "AfriNet",
+  "source_url": "https://afrinet.network",
+  "databases": {
+    "afrinet": {
+      "tables": {
+        "observations": {
+          "description": "Daily aggregated weather observations per station",
+          "sort_desc": "date",
+          "facets": ["station_id", "country"],
+          "columns": {
+            "date": "Observation date (UTC)",
+            "station_id": "Unique station identifier",
+            "station_name": "Station name",
+            "latitude": "Latitude (WGS84)",
+            "longitude": "Longitude (WGS84)",
+            "country": "Country of deployment",
+            "temperature_c_mean": "Mean daily temperature (°C)",
+            "temperature_c_min": "Minimum daily temperature (°C)",
+            "temperature_c_max": "Maximum daily temperature (°C)",
+            "humidity_pct_mean": "Mean relative humidity (%)",
+            "rainfall_mm_total": "Total daily precipitation (mm)",
+            "wind_speed_ms_mean": "Mean wind speed (m/s)",
+            "wind_gust_ms_max": "Maximum wind gust (m/s)",
+            "wind_direction_deg_mean": "Mean wind direction (°)",
+            "pressure_relative_hpa_mean": "Mean relative pressure (hPa)",
+            "pressure_absolute_hpa_mean": "Mean absolute pressure (hPa)",
+            "observations_count": "Number of 5-minute observations aggregated",
+            "first_observation_utc": "Timestamp of first observation (UTC)",
+            "last_observation_utc": "Timestamp of last observation (UTC)"
+          }
+        }
+      }
+    }
+  }
+}
