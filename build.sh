@@ -21,7 +21,7 @@ for STATION in "${STATIONS[@]}"; do
   curl -sf "$URL" -o "$FILE" || { echo "Skipping $STATION (not found)"; continue; }
 
   # Load into SQLite table named 'observations'
-  csvs-to-sqlite "$FILE" $DB -t observations --if-exists append
+  csvs-to-sqlite "$FILE" $DB -t observations 
 done
 
 echo "Database built successfully."
